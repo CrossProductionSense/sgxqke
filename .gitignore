@@ -1,0 +1,13 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+/vendor/
+/node_modules/
+.env
+.env.backup
+.env.*
+*.log
+.phpunit.result.cache
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+/docs/
